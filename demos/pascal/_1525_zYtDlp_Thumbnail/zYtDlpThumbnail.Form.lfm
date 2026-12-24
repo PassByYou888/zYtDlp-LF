@@ -1,0 +1,158 @@
+object frmYtDlpThumbnail: TfrmYtDlpThumbnail
+  Left = 0
+  Top = 0
+  Caption = 'zYtDlp-LF Thumbnail - 封面前瞻（LingoFuse）'
+  ClientHeight = 700
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16053492
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 560
+      Height = 36
+      Caption = 'zYtDlp-LF Thumbnail'
+      Font.Height = -30
+      Font.Name = 'Microsoft YaHei UI'
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 920
+      Height = 22
+      Caption = '封面前瞻：抓取视频缩略图并直接预览，返回尺寸、字节数、SHA-256 与 spool 文件路径。'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 612
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblUrl: TLabel
+      Left = 24
+      Top = 12
+      Width = 80
+      Height = 22
+      Caption = '视频地址'
+      ParentColor = False
+    end
+    object edtUrl: TEdit
+      Left = 24
+      Top = 38
+      Width = 580
+      Height = 34
+      TabOrder = 0
+      Text = 'https://www.bilibili.com/video/BV1GJ411x7h7'
+    end
+    object lblMax: TLabel
+      Left = 620
+      Top = 12
+      Width = 160
+      Height = 22
+      Caption = '最多抓取张数'
+      ParentColor = False
+    end
+    object cboMax: TComboBox
+      Left = 620
+      Top = 38
+      Width = 120
+      Height = 34
+      ItemHeight = 0
+      Items.Strings = (
+        '1 张'
+        '3 张'
+        '5 张')
+      ItemIndex = 0
+      Style = csDropDownList
+      TabOrder = 1
+    end
+    object btnRun: TButton
+      Left = 760
+      Top = 34
+      Width = 216
+      Height = 44
+      Caption = '抓取并预览封面'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 2
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 88
+      Width = 952
+      Height = 26
+      Caption = '就绪：等待抓取'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object pnlImage: TPanel
+      Left = 24
+      Top = 128
+      Width = 452
+      Height = 458
+      Anchors = [akLeft, akTop, akBottom]
+      BevelOuter = bvLowered
+      Color = 15790320
+      TabOrder = 3
+      object imgPreview: TImage
+        Left = 6
+        Top = 6
+        Width = 440
+        Height = 446
+        Align = alClient
+        Center = True
+        Proportional = True
+        Stretch = True
+      end
+    end
+    object memLog: TMemo
+      Left = 492
+      Top = 128
+      Width = 484
+      Height = 458
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -15
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 4
+      WordWrap = False
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 928
+    Top = 16
+  end
+end

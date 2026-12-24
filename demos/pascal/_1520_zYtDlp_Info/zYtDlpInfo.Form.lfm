@@ -1,0 +1,127 @@
+object frmYtDlpInfo: TfrmYtDlpInfo
+  Left = 0
+  Top = 0
+  Caption = 'zYtDlp-LF Info - 视频元数据检查器（LingoFuse）'
+  ClientHeight = 700
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16053492
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 520
+      Height = 36
+      Caption = 'zYtDlp-LF Info'
+      Font.Height = -30
+      Font.Name = 'Microsoft YaHei UI'
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 900
+      Height = 22
+      Caption = '视频元数据检查器：yt-dlp 2026.12.12 + LingoFuse IPC（App "YtDlp"，ipc:ytdlp）'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 612
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblUrl: TLabel
+      Left = 24
+      Top = 16
+      Width = 160
+      Height = 22
+      Caption = '视频地址（支持直链/B站）'
+      ParentColor = False
+    end
+    object edtUrl: TEdit
+      Left = 24
+      Top = 42
+      Width = 640
+      Height = 34
+      TabOrder = 0
+      Text = 'https://www.bilibili.com/video/BV1GJ411x7h7'
+    end
+    object btnRun: TButton
+      Left = 696
+      Top = 38
+      Width = 280
+      Height = 44
+      Caption = '检查元数据'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 1
+    end
+    object lblHint: TLabel
+      Left = 24
+      Top = 92
+      Width = 900
+      Height = 22
+      Caption = '说明：读取标题、时长、作者、播放量、缩略图、格式数量与字幕轨道等信息，不会下载媒体文件。'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 128
+      Width = 952
+      Height = 26
+      Caption = '就绪：等待检查'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object memLog: TMemo
+      Left = 24
+      Top = 164
+      Width = 952
+      Height = 422
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 2
+      WordWrap = False
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 928
+    Top = 16
+  end
+end

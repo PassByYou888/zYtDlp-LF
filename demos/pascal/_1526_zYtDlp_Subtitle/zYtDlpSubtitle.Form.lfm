@@ -1,0 +1,149 @@
+object frmYtDlpSubtitle: TfrmYtDlpSubtitle
+  Left = 0
+  Top = 0
+  Caption = 'zYtDlp-LF Subtitle - 字幕 / 弹幕提取器（LingoFuse）'
+  ClientHeight = 700
+  ClientWidth = 1000
+  Color = 16448250
+  Font.Height = -19
+  Font.Name = 'Microsoft YaHei UI'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.0'
+  object pnlHeader: TPanel
+    Left = 0
+    Top = 0
+    Width = 1000
+    Height = 88
+    Align = alTop
+    BevelOuter = bvNone
+    Color = 16053492
+    TabOrder = 0
+    object lblTitle: TLabel
+      Left = 24
+      Top = 12
+      Width = 560
+      Height = 36
+      Caption = 'zYtDlp-LF Subtitle'
+      Font.Height = -30
+      Font.Name = 'Microsoft YaHei UI'
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSub: TLabel
+      Left = 24
+      Top = 54
+      Width = 930
+      Height = 22
+      Caption = '字幕 / 弹幕提取器：读取视频可用字幕与 B 站弹幕轨道，或直接抓取 VTT/SRT/ASS 字幕链接并返回文本预览。'
+      Font.Height = -16
+      Font.Color = 7368816
+      ParentColor = False
+      ParentFont = False
+    end
+  end
+  object pnlBody: TPanel
+    Left = 0
+    Top = 88
+    Width = 1000
+    Height = 612
+    Align = alClient
+    BevelOuter = bvNone
+    Color = 16448250
+    TabOrder = 1
+    object lblUrl: TLabel
+      Left = 24
+      Top = 12
+      Width = 160
+      Height = 22
+      Caption = '视频地址 / 字幕直链'
+      ParentColor = False
+    end
+    object edtUrl: TEdit
+      Left = 24
+      Top = 38
+      Width = 700
+      Height = 34
+      TabOrder = 0
+      Text = 'https://www.bilibili.com/video/BV1kWUSzSETq'
+    end
+    object btnRun: TButton
+      Left = 800
+      Top = 34
+      Width = 176
+      Height = 44
+      Caption = '提取字幕'
+      Default = True
+      OnClick = btnRunClick
+      TabOrder = 5
+    end
+    object chkDirect: TCheckBox
+      Left = 24
+      Top = 86
+      Width = 260
+      Height = 28
+      Caption = '直链字幕文件（VTT/SRT/ASS）'
+      TabOrder = 1
+    end
+    object lblLang: TLabel
+      Left = 304
+      Top = 86
+      Width = 160
+      Height = 22
+      Caption = '语言代码（all/zh/en）'
+      ParentColor = False
+    end
+    object edtLang: TEdit
+      Left = 304
+      Top = 112
+      Width = 120
+      Height = 32
+      TabOrder = 2
+      Text = 'all'
+    end
+    object chkAuto: TCheckBox
+      Left = 444
+      Top = 114
+      Width = 220
+      Height = 28
+      Caption = '包含自动生成字幕'
+      TabOrder = 3
+      Checked = True
+    end
+    object lblStatus: TLabel
+      Left = 24
+      Top = 160
+      Width = 952
+      Height = 26
+      Caption = '就绪：等待提取'
+      Font.Height = -18
+      Font.Style = [fsBold]
+      Font.Color = 1973790
+      ParentColor = False
+      ParentFont = False
+    end
+    object memLog: TMemo
+      Left = 24
+      Top = 196
+      Width = 952
+      Height = 390
+      Anchors = [akLeft, akTop, akRight, akBottom]
+      Font.Height = -16
+      Font.Name = 'Consolas'
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssBoth
+      TabOrder = 4
+      WordWrap = False
+    end
+  end
+  object tmrAuto: TTimer
+    Enabled = False
+    Interval = 400
+    OnTimer = tmrAutoTimer
+    Left = 928
+    Top = 16
+  end
+end

@@ -1,0 +1,39 @@
+# zYtDlp-LF
+
+> yt-dlp 2026.12.12 video/audio extraction exposed to Pascal (and future languages) through LingoFuse. App "YtDlp", endpoint ipc:ytdlp, JSON envelope v1.
+
+## What it provides
+
+- `ytdlp.lookup`: video metadata (title, duration, uploader, view count, formats count, thumbnails, subtitle tracks) for up to 20 URLs.
+- `ytdlp.formats`: enumerate DASH/HLS/direct formats with video_only, audio_only, combined, min_height, max_height filters and recommended format pairs.
+- `ytdlp.playlist`: expand playlists or batch URL lists into entry lists.
+- `ytdlp.download`: download/merge video via yt-dlp + FFmpeg into spool, returning path, size, SHA-256 and MIME.
+- `ytdlp.audio`: extract audio to mp3, m4a, aac, opus, wav or flac with quality control.
+- `ytdlp.thumbnail`: fetch video thumbnails with max_thumbnails control.
+- `ytdlp.subtitles`: read video subtitle/danmaku tracks or fetch a direct VTT/SRT/ASS subtitle URL, with text_head preview.
+- `ytdlp.search`: search with ytsearch/bilisearch/soundcloudsearch and related prefixes.
+- `save_blob=true`: large JSON/text summaries written to spool files for zero-copy mapping in Pascal.
+- Seven Pascal client units under `clients/pascal/`; FPC 3.2.2 and Delphi 37 compatible.
+
+## Demos
+
+- 8 Lazarus/FPC demos: 1519 CLI, 1520 Info, 1521 Formats, 1522 Playlist, 1523 Downloader, 1524 Audio, 1525 Thumbnail, 1526 Subtitle.
+- 1 Delphi compatibility demo: 1527 DelphiCompat.
+- Demo sources and real screenshots: `demos/pascal/`.
+- Demo evidence: 1519 CLI `SUMMARY passed=11/11`; 1520-1526 exit code 0 with `DEMO_OK`; 1527 prints `DELPHI_COMPAT_OK`.
+
+## Entry points
+
+- `README.md` / `README_en.md`: overview, API summary, build steps, statistics, screenshots.
+- `docs/API.md`: request/response fields and error codes.
+- `docs/PASCAL_CLIENT.md`: Pascal units, facade, blob usage, compile notes.
+- `docs/BUILD_AND_RUN.md`: environment, service start, smoke, demo build/run commands.
+- `docs/ECOSYSTEM.md`: position among zCrawl-LF, zScrapling-LF, zTrafilatura-LF and yt-dlp.
+- `THIRD_PARTY_NOTICES.md`: licenses and runtime dependencies.
+- `tests/lf_client_smoke.py`: 16-check LingoFuse service smoke.
+
+## Dependency boundaries
+
+- Python: yt-dlp 2026.12.12 plus pip dependencies; no GPU, no model weights. FFmpeg must be available for merging and audio extraction.
+- LingoFuse runtime DLLs and Python package are local installations, not committed.
+- Pascal demos need FPC 3.2.2, Lazarus LCL and local Z core units; Delphi 37 is optional for 1527.
