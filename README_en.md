@@ -73,7 +73,7 @@ Error codes: `BAD_REQUEST`, `INVALID_URL`, `INVALID_RULE`, `BACKEND_UNAVAILABLE`
 - `ytdlp_lf_service.py` — LingoFuse service entry (App `YtDlp`).
 - `src\ytdlplf\` — `config.py`, `proto.py`, `rules.py`, `worker.py` (yt-dlp subprocess), `engine.py` (queue, semaphore concurrency, timeout, spool cleanup, blobs), `lfbridge.py`.
 - `clients\pascal\` — `YtDlp.Types`, `YtDlp.Json`, `YtDlp.Protocol`, `YtDlp.Client`, `YtDlp.Blob`, `YtDlp.Service.Manager`, `YtDlp.Facade` plus `lf\` bindings.
-- `demos\pascal\` — eight Lazarus/FPC demos (1519–1526), one Delphi compatibility demo (1527), shared demo kit, real screenshots and docs.
+- `demos\pascal\` — twelve Lazarus/FPC demos (1519–1526, 1585–1588), one Delphi compatibility demo (1527), shared demo kit, real screenshots and docs.
 - `docs\` — `API.md`, `PASCAL_CLIENT.md`, `BUILD_AND_RUN.md`, `ECOSYSTEM.md`.
 - `tests\` — engine smoke (15 checks) and LingoFuse end-to-end smoke (16 checks).
 

@@ -45,3 +45,21 @@ _1519_zYtDlp_CLI.exe --mode=download --url=https://www.w3schools.com/html/mov_bb
 ## 本次实跑记录
 
 2026-12-25 编译并运行：1519 CLI `SUMMARY passed=11/11`，1520–1526 七个图形 Demo 全部退出码 0 且日志 `DEMO_OK`，1527 Delphi 兼容 Demo 退出码 0 且输出 `DELPHI_COMPAT_OK`。截图位于 `screenshots\`，结果与日志位于 Q 盘工作副本的 `screenshots\`。
+
+
+## 2026-12-25 补充实际应用 Demo（1585–1588，实跑与截图）
+
+本次全部新增 Demo 均按知识库 UI 刚性红线用 `.lfm` + `.pas` 成对实现（`{$R *.lfm}`、`Application.Scaled := False`、正文 `Font.Height = -16`），全部经 `lazbuild` 编译并通过 `--auto` 实跑，日志末尾 `DEMO_OK`；截图为真实窗口 PNG（归档在 `screenshots\`），业务导出文件写在 Q 盘工作副本的 `Binary\`。
+
+- **1585 `_1585_zYtDlp_ArchiveManifest`** — 视频归档清单：真实 B 站视频元信息与格式清单；实跑：《【官方 MV】Never Gon》索尼音乐中国，时长 3:32，格式 15 个；截图 `screenshots\1585_zYtDlp_ArchiveManifest.png`。
+- **1586 `_1586_zYtDlp_DanmakuDigest`** — 弹幕摘要：抓取并解析 1200 条弹幕样本；实跑：弹幕 1200 条，抽样 10 条，导出 danmaku_digest.txt；截图 `screenshots\1586_zYtDlp_DanmakuDigest.png`。
+- **1587 `_1587_zYtDlp_QualityPlanner`** — 画质规划器：按 ≤1080p 选择视频+音频并估体积；实跑：推荐 30080+30280，≤1080p，预计 71.7 MB，共 15 个格式；截图 `screenshots\1587_zYtDlp_QualityPlanner.png`。
+- **1588 `_1588_zYtDlp_AudioPlanner`** — 音轨规划器：挑选最佳 m4a 音轨并估算体积；实跑：最佳音轨 30280 m4a 204kbps 约 5.2 MB，共 3 条；截图 `screenshots\1588_zYtDlp_AudioPlanner.png`。
+
+常用运行方式（示例）：
+
+```powershell
+.\Binary\_1585_zYtDlp_ArchiveManifest.exe --auto --base=<demo-dir> --json=result.json --log=run.log --shot=screen.png
+```
+
+每个新增 GUI Demo 都接受 `--auto --base=<demo-dir> --json=<result.json> --log=<run.log> --shot=<screen.png>`，并支持 `--url=` / `--input1=` / `--extra=` / `--input2=` 覆盖默认输入；默认值均指向可访问的真实公开站点，可直接点击窗口按钮复跑。

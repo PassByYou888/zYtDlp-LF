@@ -79,7 +79,7 @@ demos\pascal\Binary\_1520_zYtDlp_Info.exe --auto --base=<repo-dir>
 - `ytdlp_lf_service.py`：LingoFuse 服务入口（App `YtDlp`）。
 - `src\ytdlplf\`：`config.py`、`proto.py`、`rules.py`、`worker.py`（yt-dlp 子进程）、`engine.py`（任务队列、信号量并发、超时、spool 清理与 blob）、`lfbridge.py`。
 - `clients\pascal\`：`YtDlp.Types`、`YtDlp.Json`、`YtDlp.Protocol`、`YtDlp.Client`、`YtDlp.Blob`、`YtDlp.Service.Manager`、`YtDlp.Facade` 与 `lf\` 绑定。
-- `demos\pascal\`：8 个 Lazarus/FPC Demo（1519–1526）、1 个 Delphi 兼容示例（1527）、共享 Demo Kit、实跑截图与说明。
+- `demos\pascal\`：12 个 Lazarus/FPC Demo（1519–1526、1585–1588）、1 个 Delphi 兼容示例（1527）、共享 Demo Kit、实跑截图与说明。
 - `docs\`：`API.md`、`PASCAL_CLIENT.md`、`BUILD_AND_RUN.md`、`ECOSYSTEM.md`。
 - `tests\service_smoke.py`（15 项引擎冒烟）、`tests\lf_client_smoke.py`（16 项 LingoFuse 端到端冒烟）。
 - `scripts\start_service.ps1`、`source-data\`、`requirements\`、`LICENSES\`、`THIRD_PARTY_NOTICES.md`、`LICENSE`、`llms.txt`。

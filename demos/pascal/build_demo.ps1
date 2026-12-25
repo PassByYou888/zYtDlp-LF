@@ -47,7 +47,11 @@ $projects = @(
     '_1523_zYtDlp_Downloader\_1523_zYtDlp_Downloader.lpi',
     '_1524_zYtDlp_Audio\_1524_zYtDlp_Audio.lpi',
     '_1525_zYtDlp_Thumbnail\_1525_zYtDlp_Thumbnail.lpi',
-    '_1526_zYtDlp_Subtitle\_1526_zYtDlp_Subtitle.lpi'
+    '_1526_zYtDlp_Subtitle\_1526_zYtDlp_Subtitle.lpi',
+    '_1585_zYtDlp_ArchiveManifest\_1585_zYtDlp_ArchiveManifest.lpi',
+    '_1586_zYtDlp_DanmakuDigest\_1586_zYtDlp_DanmakuDigest.lpi',
+    '_1587_zYtDlp_QualityPlanner\_1587_zYtDlp_QualityPlanner.lpi',
+    '_1588_zYtDlp_AudioPlanner\_1588_zYtDlp_AudioPlanner.lpi'
 )
 Push-Location $root
 try {
