@@ -1,9 +1,8 @@
 # Build the zYtDlp-LF Pascal demos (Windows PowerShell)
 # Usage:
-#   $env:Z_CORE_DIR = "<directory holding Z.Core.pas and other Z core units>"
 #   powershell -File demos\pascal\build_demo.ps1
-# Optional: -Lazbuild "<path to lazbuild.exe>", or set LAZBUILD / DCC64_RSVARS.
-# Z core units are copied into demos\pascal\Temp\zcore at build time and are not committed.
+# Optional: -Lazbuild "<path to lazbuild.exe>", or set LAZBUILD / FPC / DCC64_RSVARS.
+# The complete Z core library is bundled in this repository under demos\pascal\zcore and compiled in place.
 param(
     [string]$Lazbuild = ''
 )
@@ -21,14 +20,7 @@ if (-not $Lazbuild) {
 }
 if (-not $Lazbuild) { throw 'lazbuild.exe not found; pass -Lazbuild or set LAZBUILD.' }
 
-if (-not (Test-Path "$root\Temp\zcore\Z.Core.pas")) {
-    $src = $env:Z_CORE_DIR
-    if (-not $src -or -not (Test-Path $src)) { throw 'Set Z_CORE_DIR to the folder containing Z.Core.pas before building.' }
-    Write-Host "Sync Z core units from $src to $root\Temp\zcore ..."
-    New-Item -ItemType Directory -Force -Path "$root\Temp\zcore" | Out-Null
-    Copy-Item (Join-Path $src '*.pas'), (Join-Path $src '*.inc') "$root\Temp\zcore" -Force
-    if (Test-Path "$src\Z.MD5_64.obj") { Copy-Item "$src\Z.MD5_*.obj" "$root\Temp\zcore\" -Force }
-}
+if (-not (Test-Path "$root\zcore\Z.Core.pas")) { throw 'Bundled Z core copy missing: demos\pascal\zcore\Z.Core.pas' }
 Copy-Item "$repo\clients\pascal\YtDlp.*.pas" "$root\Common\" -Force
 Copy-Item "$repo\clients\pascal\lf\*.pas" "$root\Common\" -Force
 
@@ -70,7 +62,7 @@ try {
     if ($rsvars -and (Test-Path $rsvars) -and (Test-Path "$root\_1527_zYtDlp_DelphiCompat\zYtDlp_Compat.dpr")) {
         $dpr = Join-Path $root '_1527_zYtDlp_DelphiCompat'
         New-Item -ItemType Directory -Force -Path "$root\Temp\dcu\_1527_zYtDlp_DelphiCompat" | Out-Null
-        $cmd = 'call "' + $rsvars + '" >nul && cd /d "' + $dpr + '" && dcc64 -B -Q -U"..\Common;..\Temp\zcore" -I"..\Common;..\Temp\zcore" -NSSystem -E"..\Binary" -NU"..\Temp\dcu\_1527_zYtDlp_DelphiCompat" zYtDlp_Compat.dpr'
+        $cmd = 'call "' + $rsvars + '" >nul && cd /d "' + $dpr + '" && dcc64 -B -Q -U"..\Common;..\zcore" -I"..\Common;..\zcore" -NSSystem -E"..\Binary" -NU"..\Temp\dcu\_1527_zYtDlp_DelphiCompat" zYtDlp_Compat.dpr'
         cmd /c $cmd
         if ($LASTEXITCODE -ne 0) { throw 'dcc64 failed: 1527 Delphi compatibility demo' }
     }
