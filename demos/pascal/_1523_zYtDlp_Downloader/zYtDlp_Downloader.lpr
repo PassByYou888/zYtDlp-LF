@@ -4,10 +4,12 @@ program zYtDlp_Downloader;
 
 uses
   Interfaces, Forms, zYtDlpDownloader.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zYtDlp-LF Downloader';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmYtDlpDownloader, frmYtDlpDownloader);
   Application.Run;

@@ -4,10 +4,12 @@ program zYtDlp_Info;
 
 uses
   Interfaces, Forms, zYtDlpInfo.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zYtDlp-LF Info';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmYtDlpInfo, frmYtDlpInfo);
   Application.Run;

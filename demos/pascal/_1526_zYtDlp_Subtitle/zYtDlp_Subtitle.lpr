@@ -4,10 +4,12 @@ program zYtDlp_Subtitle;
 
 uses
   Interfaces, Forms, zYtDlpSubtitle.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zYtDlp-LF Subtitle';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmYtDlpSubtitle, frmYtDlpSubtitle);
   Application.Run;

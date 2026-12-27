@@ -6,6 +6,7 @@ object frmYtDlpFormats: TfrmYtDlpFormats
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmYtDlpFormats: TfrmYtDlpFormats
       Height = 36
       Caption = 'zYtDlp-LF Formats'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmYtDlpFormats: TfrmYtDlpFormats
       Height = 22
       Caption = '格式浏览器：枚举 DASH/HLS/直链格式，按视频、音频、合并流或分辨率筛选，并给出推荐组合。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -110,6 +113,7 @@ object frmYtDlpFormats: TfrmYtDlpFormats
       Height = 26
       Caption = '就绪：等待扫描'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -122,6 +126,7 @@ object frmYtDlpFormats: TfrmYtDlpFormats
       Height = 456
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

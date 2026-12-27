@@ -6,6 +6,7 @@ object frmzYtDlpDanmakuDigest: TfrmzYtDlpDanmakuDigest
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmzYtDlpDanmakuDigest: TfrmzYtDlpDanmakuDigest
       Height = 36
       Caption = '弹幕摘要器'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmzYtDlpDanmakuDigest: TfrmzYtDlpDanmakuDigest
       Height = 22
       Caption = 'zYtDlp-LF 实际应用 Demo 1586：下载 B 站弹幕，解析条数并抽取前 20 条生成可读摘要'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmzYtDlpDanmakuDigest: TfrmzYtDlpDanmakuDigest
       Height = 22
       Caption = '用途：subtitles 下载弹幕后解析 XML，导出 danmaku_digest.txt / danmaku_stats.csv。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmzYtDlpDanmakuDigest: TfrmzYtDlpDanmakuDigest
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmzYtDlpDanmakuDigest: TfrmzYtDlpDanmakuDigest
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

@@ -6,6 +6,7 @@ object frmYtDlpThumbnail: TfrmYtDlpThumbnail
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmYtDlpThumbnail: TfrmYtDlpThumbnail
       Height = 36
       Caption = 'zYtDlp-LF Thumbnail'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmYtDlpThumbnail: TfrmYtDlpThumbnail
       Height = 22
       Caption = '封面前瞻：抓取视频缩略图并直接预览，返回尺寸、字节数、SHA-256 与 spool 文件路径。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -108,6 +111,7 @@ object frmYtDlpThumbnail: TfrmYtDlpThumbnail
       Height = 26
       Caption = '就绪：等待抓取'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -140,6 +144,7 @@ object frmYtDlpThumbnail: TfrmYtDlpThumbnail
       Height = 458
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

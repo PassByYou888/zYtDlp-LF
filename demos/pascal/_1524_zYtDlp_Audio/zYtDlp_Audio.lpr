@@ -4,10 +4,12 @@ program zYtDlp_Audio;
 
 uses
   Interfaces, Forms, zYtDlpAudio.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zYtDlp-LF Audio';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmYtDlpAudio, frmYtDlpAudio);
   Application.Run;

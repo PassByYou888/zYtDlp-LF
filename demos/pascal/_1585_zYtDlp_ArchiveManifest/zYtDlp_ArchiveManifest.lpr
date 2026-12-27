@@ -8,10 +8,12 @@ program zYtDlp_ArchiveManifest;
 
 uses
   Interfaces, Forms, zYtDlpArchiveManifest.Form;
+{$R *.res}
 
 begin
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Title := '_1585_zYtDlp_ArchiveManifest';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmzYtDlpArchiveManifest, frmzYtDlpArchiveManifest);
   Application.Run;

@@ -6,6 +6,7 @@ object frmYtDlpDownloader: TfrmYtDlpDownloader
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmYtDlpDownloader: TfrmYtDlpDownloader
       Height = 36
       Caption = 'zYtDlp-LF Downloader'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmYtDlpDownloader: TfrmYtDlpDownloader
       Height = 22
       Caption = '视频下载台：经 yt-dlp + ffmpeg 下载/合并，产物落到 spool 并返回大小、SHA-256 与零拷贝 mmap 预览。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -133,6 +136,7 @@ object frmYtDlpDownloader: TfrmYtDlpDownloader
       Height = 26
       Caption = '就绪：等待下载'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -145,6 +149,7 @@ object frmYtDlpDownloader: TfrmYtDlpDownloader
       Height = 390
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

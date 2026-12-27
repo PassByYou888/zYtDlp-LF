@@ -8,10 +8,12 @@ program zYtDlp_QualityPlanner;
 
 uses
   Interfaces, Forms, zYtDlpQualityPlanner.Form;
+{$R *.res}
 
 begin
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Title := '_1587_zYtDlp_QualityPlanner';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmzYtDlpQualityPlanner, frmzYtDlpQualityPlanner);
   Application.Run;

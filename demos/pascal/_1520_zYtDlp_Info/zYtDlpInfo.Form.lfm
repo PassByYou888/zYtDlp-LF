@@ -6,6 +6,7 @@ object frmYtDlpInfo: TfrmYtDlpInfo
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmYtDlpInfo: TfrmYtDlpInfo
       Height = 36
       Caption = 'zYtDlp-LF Info'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmYtDlpInfo: TfrmYtDlpInfo
       Height = 22
       Caption = '视频元数据检查器：yt-dlp 2026.12.12 + LingoFuse IPC（App "YtDlp"，ipc:ytdlp）'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -86,6 +89,7 @@ object frmYtDlpInfo: TfrmYtDlpInfo
       Height = 22
       Caption = '说明：读取标题、时长、作者、播放量、缩略图、格式数量与字幕轨道等信息，不会下载媒体文件。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -97,6 +101,7 @@ object frmYtDlpInfo: TfrmYtDlpInfo
       Height = 26
       Caption = '就绪：等待检查'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -109,6 +114,7 @@ object frmYtDlpInfo: TfrmYtDlpInfo
       Height = 422
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

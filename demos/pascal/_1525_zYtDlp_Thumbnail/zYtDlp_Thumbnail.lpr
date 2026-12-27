@@ -4,10 +4,12 @@ program zYtDlp_Thumbnail;
 
 uses
   Interfaces, Forms, zYtDlpThumbnail.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zYtDlp-LF Thumbnail';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmYtDlpThumbnail, frmYtDlpThumbnail);
   Application.Run;

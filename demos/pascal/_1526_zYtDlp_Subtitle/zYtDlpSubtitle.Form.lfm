@@ -6,6 +6,7 @@ object frmYtDlpSubtitle: TfrmYtDlpSubtitle
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmYtDlpSubtitle: TfrmYtDlpSubtitle
       Height = 36
       Caption = 'zYtDlp-LF Subtitle'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmYtDlpSubtitle: TfrmYtDlpSubtitle
       Height = 22
       Caption = '字幕 / 弹幕提取器：读取视频可用字幕与 B 站弹幕轨道，或直接抓取 VTT/SRT/ASS 字幕链接并返回文本预览。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -119,6 +122,7 @@ object frmYtDlpSubtitle: TfrmYtDlpSubtitle
       Height = 26
       Caption = '就绪：等待提取'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -131,6 +135,7 @@ object frmYtDlpSubtitle: TfrmYtDlpSubtitle
       Height = 390
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

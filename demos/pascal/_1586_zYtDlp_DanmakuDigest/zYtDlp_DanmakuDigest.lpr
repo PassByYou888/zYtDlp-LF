@@ -8,10 +8,12 @@ program zYtDlp_DanmakuDigest;
 
 uses
   Interfaces, Forms, zYtDlpDanmakuDigest.Form;
+{$R *.res}
 
 begin
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Title := '_1586_zYtDlp_DanmakuDigest';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmzYtDlpDanmakuDigest, frmzYtDlpDanmakuDigest);
   Application.Run;

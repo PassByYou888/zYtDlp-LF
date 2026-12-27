@@ -8,10 +8,12 @@ program zYtDlp_AudioPlanner;
 
 uses
   Interfaces, Forms, zYtDlpAudioPlanner.Form;
+{$R *.res}
 
 begin
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Title := '_1588_zYtDlp_AudioPlanner';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmzYtDlpAudioPlanner, frmzYtDlpAudioPlanner);
   Application.Run;

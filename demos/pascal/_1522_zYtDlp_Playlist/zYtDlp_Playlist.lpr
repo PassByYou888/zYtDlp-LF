@@ -4,10 +4,12 @@ program zYtDlp_Playlist;
 
 uses
   Interfaces, Forms, zYtDlpPlaylist.Form;
+{$R *.res}
 
 begin
   Application.Scaled := True;
   Application.Title := 'zYtDlp-LF Playlist';
+  RequireDerivedFormResource := True;
   Application.Initialize;
   Application.CreateForm(TfrmYtDlpPlaylist, frmYtDlpPlaylist);
   Application.Run;

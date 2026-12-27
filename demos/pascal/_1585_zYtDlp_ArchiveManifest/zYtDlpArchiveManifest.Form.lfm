@@ -6,6 +6,7 @@ object frmzYtDlpArchiveManifest: TfrmzYtDlpArchiveManifest
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmzYtDlpArchiveManifest: TfrmzYtDlpArchiveManifest
       Height = 36
       Caption = '媒体归档清单'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmzYtDlpArchiveManifest: TfrmzYtDlpArchiveManifest
       Height = 22
       Caption = 'zYtDlp-LF 实际应用 Demo 1585：解析视频元数据，生成可归档的标题/上传者/时长/清晰度清单'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -102,6 +105,7 @@ object frmzYtDlpArchiveManifest: TfrmzYtDlpArchiveManifest
       Height = 22
       Caption = '用途：lookup 元数据并格式化为清单，导出 archive_manifest.txt / .csv。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -113,6 +117,7 @@ object frmzYtDlpArchiveManifest: TfrmzYtDlpArchiveManifest
       Height = 26
       Caption = '就绪：等待执行'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -125,6 +130,7 @@ object frmzYtDlpArchiveManifest: TfrmzYtDlpArchiveManifest
       Height = 372
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True

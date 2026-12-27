@@ -6,6 +6,7 @@ object frmYtDlpPlaylist: TfrmYtDlpPlaylist
   ClientWidth = 1000
   Color = 16448250
   Font.Height = -19
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
@@ -27,6 +28,7 @@ object frmYtDlpPlaylist: TfrmYtDlpPlaylist
       Height = 36
       Caption = 'zYtDlp-LF Playlist'
       Font.Height = -30
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentColor = False
@@ -39,6 +41,7 @@ object frmYtDlpPlaylist: TfrmYtDlpPlaylist
       Height = 22
       Caption = '播放列表 / 批量条目展开器：一次提交最多 20 个 URL，逐条列出标题、时长、来源站点与链接。'
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Color = 7368816
       ParentColor = False
       ParentFont = False
@@ -126,6 +129,7 @@ object frmYtDlpPlaylist: TfrmYtDlpPlaylist
       Height = 26
       Caption = '就绪：等待展开'
       Font.Height = -18
+      Font.Quality = fqCleartypeNatural
       Font.Style = [fsBold]
       Font.Color = 1973790
       ParentColor = False
@@ -138,6 +142,7 @@ object frmYtDlpPlaylist: TfrmYtDlpPlaylist
       Height = 374
       Anchors = [akLeft, akTop, akRight, akBottom]
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Consolas'
       ParentFont = False
       ReadOnly = True
